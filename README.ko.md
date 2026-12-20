@@ -28,4 +28,4 @@ curl -L "$BASE/manifest.json"
 curl -L "$BASE/indexes/actors/actors-index-000001.json"
 ```
 
-이 데이터 세트는 자유 콘텐츠이며 [CC0 1.0](LICENSE)을 따릅니다.
+이 데이터 세트는 자유 콘텐츠이며, [CC0 1.0](LICENSE-CC0) 조건을 유지하면서 [MITNC-1.0](LICENSE-MITNC)의 NO CLAUDE 제외 조항(Anthropic, PBC 및 그 계열사 제외)을 추가한 [사용자 지정 라이선스](LICENSE)를 따릅니다(조항이 충돌할 경우 사용자 지정 라이선스가 우선합니다).
