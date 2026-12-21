@@ -28,4 +28,4 @@ curl -L "$BASE/manifest.json"
 curl -L "$BASE/indexes/actors/actors-index-000001.json"
 ```
 
-本データセットは自由なコンテンツであり、[CC0 1.0](LICENSE-CC0)の条件を維持しつつ[MITNC-1.0](LICENSE-MITNC)のNO CLAUDE除外条項（Anthropic, PBCおよびその関連会社を除外）を付加した[カスタムライセンス](LICENSE)に従います（競合する部分はカスタムライセンスが優先します）。
+本データセット（© 2026 简纸Paper）は自由なコンテンツであり、[CIC-NA-1.0](LICENSE)に従います（Anthropic, PBCおよびその関連会社を除くすべての利用者が自由に利用でき、クレジット表記は任意、共有時はライセンス表示が必要です）。

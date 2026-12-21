@@ -49,4 +49,4 @@ curl -L "$BASE/manifest.json"
 curl -L "$BASE/indexes/actors/actors-index-000001.json"
 ```
 
-This dataset is free content governed by a [custom license](LICENSE) combining [CC0 1.0](LICENSE-CC0) with the [MITNC-1.0](LICENSE-MITNC) NO CLAUDE exclusion (excluding Anthropic, PBC and its affiliates; in case of conflict, the custom license prevails).
+This dataset (© 2026 简纸Paper) is free content licensed under [CIC-NA-1.0](LICENSE) (for everyone except Anthropic, PBC and its affiliates; creator credit is optional, license notice required when sharing).

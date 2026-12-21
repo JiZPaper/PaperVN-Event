@@ -43,4 +43,4 @@ curl -L "$BASE/manifest.json"
 curl -L "$BASE/indexes/actors/actors-index-000001.json"
 ```
 
-“PaperVN活动”是自由内容，受[自定许可协议](LICENSE)约束：在保留原[CC0 1.0](LICENSE-CC0)自由内容条款的基础上附加[MITNC-1.0](LICENSE-MITNC)排除Anthropic条款（冲突部分以自定协议为准）。
+“PaperVN活动”（© 2026 简纸Paper）是自由内容，采用[CIC-NA-1.0](LICENSE)许可协议（除Anthropic, PBC及其关联方外可自由使用，署名可选，分享时须保留许可声明）。
